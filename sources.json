@@ -1,0 +1,42 @@
+{
+  "cohort-default-rate.data.parquet": [
+    "https://huggingface.co/datasets/inria-soda/STRABLE-benchmark/resolve/335c0a77595d4a9ddd86f46dc9c3b414f63a09a8/cohort-default-rate/data.parquet",
+    "101a2896275eb64619b2be2d8c750aea58b19a1569676328103507ac1f213cfe"
+  ],
+  "cohort-default-rate.fold": [
+    "https://raw.githubusercontent.com/soda-inria/strable/main/strable/data/folds/cohort-default-rate.parquet",
+    "27e37d920cb997f2a2822fc54d140693724263e239539f326a17bab183828697"
+  ],
+  "cohort-default-rate.config.json": [
+    "https://huggingface.co/datasets/inria-soda/STRABLE-benchmark/resolve/335c0a77595d4a9ddd86f46dc9c3b414f63a09a8/cohort-default-rate/config.json",
+    "e94b2f04889965858ffaaea9da9d30554e36fb47984165d3a022a9dca60bf102"
+  ],
+  "prepaid-financial-product.data.parquet": [
+    "https://huggingface.co/datasets/inria-soda/STRABLE-benchmark/resolve/335c0a77595d4a9ddd86f46dc9c3b414f63a09a8/prepaid-financial-product/data.parquet",
+    "fdc6a94d28bca579338010d639c744f4d6ab63c27e31accbac06924ee5af50a9"
+  ],
+  "prepaid-financial-product.fold": [
+    "https://raw.githubusercontent.com/soda-inria/strable/main/strable/data/folds/prepaid-financial-product.parquet",
+    "1b24b6a639df1773c61de832104e0fdc7fd54b05d346f208f649e38001562479"
+  ],
+  "prepaid-financial-product.config.json": [
+    "https://huggingface.co/datasets/inria-soda/STRABLE-benchmark/resolve/335c0a77595d4a9ddd86f46dc9c3b414f63a09a8/prepaid-financial-product/config.json",
+    "d96422f4a3a012433641a299aa285cc8fe4d7aec5ed9d80b205908296b584faf"
+  ],
+  "rasnf_notification_list.data.parquet": [
+    "https://huggingface.co/datasets/inria-soda/STRABLE-benchmark/resolve/335c0a77595d4a9ddd86f46dc9c3b414f63a09a8/rasnf_notification_list/data.parquet",
+    "f8fedb4d1962928831e9eb3053162563be5485d46ed0f4b87a9bdbbd26a86304"
+  ],
+  "rasnf_notification_list.fold": [
+    "https://raw.githubusercontent.com/soda-inria/strable/main/strable/data/folds/rasnf_notification_list.parquet",
+    "f935bccf97fc2cabc2207271f8123b062754f7ead4009458108a1b2895eda9db"
+  ],
+  "rasnf_notification_list.config.json": [
+    "https://huggingface.co/datasets/inria-soda/STRABLE-benchmark/resolve/335c0a77595d4a9ddd86f46dc9c3b414f63a09a8/rasnf_notification_list/config.json",
+    "821980f4791120c8abdc86d45f7281cf3ad2fdfe06349e8b46d4bf77fcda67fc"
+  ],
+  "models_diff/prior_diff_real_checkpoint_n_0_epoch_42.cpkt": [
+    "https://github.com/PriorLabs/TabPFN/raw/refs/tags/v1.0.0/tabpfn/models_diff/prior_diff_real_checkpoint_n_0_epoch_42.cpkt",
+    "3c9aadaeddbf51462af8c0ee4b3ca3c697890f77e92318abbb0821b75261c392"
+  ]
+}
